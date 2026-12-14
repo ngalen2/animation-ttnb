@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;width:1920px;background:#e9e2d4;font:800 38px sans-serif;color:#1d1b22}
+#g{display:grid;grid-template-columns:repeat(3,640px)}figure{margin:0;height:640px;text-align:center}svg{width:520px;height:560px}</style><div id=g></div>
+<script type=module>
+import {person,horse,wrap} from './chars.js';
+const L=[['HR',person({kind:'hr',mood:'flat'}),'Bạn (HR)'],['dt',person({kind:'dt',mood:'calm'}),'Đường Tăng'],['nk',person({kind:'nk',mood:'smug'}),'Ngộ Không'],['bg',person({kind:'bg',mood:'happy'}),'Bát Giới'],['st',person({kind:'st',mood:'worry'}),'Sa Tăng'],['h',horse({walk:0}),'Con ngựa']];
+document.getElementById('g').innerHTML=L.map(([k,s,n])=>`<figure>${s.startsWith('<svg')?s:wrap(s,520,560)}<figcaption>${n}</figcaption></figure>`).join('');
+window.ok=true;
+</script>
