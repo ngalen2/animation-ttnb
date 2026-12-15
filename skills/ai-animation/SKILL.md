@@ -10,3 +10,4 @@ Dự án Animation TTNB của Nga (strategist, Viễn Chí Bảo, không biết 
 - Làm từng clip (C01…C08), gửi, chờ Nga nhận xét rồi mới làm clip kế. Khi Nga "ren lại": so shotlist mới với cũ, chỉ dựng lại phần đổi.
 - Mã nguồn và quy trình đầy đủ nằm trong repo này: xem `README.md`, `docs/QUY_TRINH.md`, `docs/GHI_CHU_BAN_GIAO.md`. Giọng dùng file có sẵn `src/full/voice.wav`; cắt bằng `src/cutter.py`.
 - Kiểm tra trước khi gửi: không khung đen, đúng thời lượng, ≈ −18 LUFS, xem bảng khung hình. Nói rõ âm thanh tổng hợp chưa nghe thử.
+- Video C01–C08 hiện tại: dựng lại và ghép bằng `python src/build.py`; sửa trực tiếp `src/scene_*.js`, không chạy `mk_c1.py`, `mk_c2.py`, `mk_toc.py`.

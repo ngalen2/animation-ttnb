@@ -3,6 +3,8 @@ from playwright.sync_api import sync_playwright
 FPS=24
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a): pass
+# Windows hay trả sai kiểu file .js làm trình duyệt không chạy module
+Q.extensions_map={**Q.extensions_map,'.js':'text/javascript','.mjs':'text/javascript'}
 PORT=int(os.environ.get('PORT','8766'))
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',PORT),functools.partial(Q,directory='.'))
 threading.Thread(target=srv.serve_forever,daemon=True).start()

@@ -8,7 +8,7 @@ B=[('o1','S002','Bạn là HR.'),('o2','S003','Hôm nay bạn phỏng vấn bố
 ('sach','S011','Con ngựa là ứng viên duy nhất có lý lịch sạch.'),('sau','S012','Công ty bạn tuyển theo sáu giá trị.'),('nhin','S013','Bạn nhìn bốn người.'),
 ('xin','S014','Bạn xin sếp trốn phỏng vấn 4 con người này.'),('khong','S015','Sếp không duyệt.')]
 SH={}
-rows=json.load(open('/home/claude/shotlist_v3.json'))
+rows=json.load(open('shotlist_v3.json'))
 def tc(s): m,r=s.split(':'); return int(m)*60+float(r)
 for r in rows[1:]:
     if r[1].startswith('C01'): SH[r[0].split()[0]]=[round(tc(r[19]),3),round(tc(r[20]),3)]

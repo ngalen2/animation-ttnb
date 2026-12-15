@@ -5,10 +5,12 @@ stills*/
 *.jpg
 *.tmp
 *.log
-scene_c*.js
-scene_toc.js
 src/full/mix.wav
 src/full/music.wav
 src/full/sfx.wav
 src/c*/mix.wav
 *.mp4
+src/rest/*.wav
+src/output/
+src/st_*/
+*.bak

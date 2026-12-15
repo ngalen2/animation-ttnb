@@ -7,7 +7,7 @@ B=[('r1','S016','Bạn bảo Bát Giới tư vấn thử một chiếc nhẫn.')
 ('c3','S024','Muốn giới thiệu một chiếc nhẫn, tôi đeo nó trước.'),('c4','S025','Muốn nói một việc dễ hay khó, tôi tự tay làm thử.'),
 ('c5','S026','Chưa thử, tôi nói thẳng là "tôi chưa thử nhưng sẽ cố gắng thử".'),('c6','S027','Khi bạn và tôi đều nói từ trải nghiệm thật,'),('c7','S028','chúng ta mới tin nhau và hiểu đúng công việc.')]
 def tc(s): m,r=s.split(':'); return int(m)*60+float(r)
-rows=json.load(open('/home/claude/shotlist_v3.json'))
+rows=json.load(open('shotlist_v3.json'))
 SH={}
 for r in rows[1:]:
     if r[1].startswith('C02'): SH[r[0].split()[0]]=[round(tc(r[19])-OFF,3),round(tc(r[20])-OFF,3)]
