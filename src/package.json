@@ -1,17 +1,12 @@
 {
-  "name": "v15",
+  "name": "animation-ttnb",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
+  "description": "Video hoạt hình 6 giá trị Viễn Chí Bảo",
   "license": "ISC",
   "dependencies": {
     "@fontsource/be-vietnam-pro": "^5.3.1",
     "@fontsource/phudu": "^5.3.1",
     "three": "^0.187.0"
-  }
+  },
+  "private": true
 }

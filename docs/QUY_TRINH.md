@@ -1,4 +1,5 @@
 # Quy trình một clip
+> Đoạn C01–C08 hiện tại dựng bằng `src/build.py`. Các bước dưới dùng khi viết một clip mới.
 1. Đọc các dòng shot của clip trong shotlist; viết `mk_cX_tl.py` (copy từ `mk_c2_tl.py`) để lập mốc từ/beat/cắt giọng và cửa sổ từng shot (giờ cục bộ của clip).
 2. Cắt giọng bằng `cutter.py`. Kiểm tra rms tại mép cắt ≤ 0.004, không cắt nào chồng cắt trước.
 3. Viết `cX_block.js` (bối cảnh, slide 2D), `cX_shots.js` (cú máy, bảng `D2` cho shot 2D, tập `SLIDES`), `mk_cX.py`, `index_cX.html`, `render_cX.py`.
